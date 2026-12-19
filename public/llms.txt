@@ -1,0 +1,56 @@
+# The Casa Elan
+
+> The Casa Elan is the architecture and interior design practice of Dimple Pandit, an architect based in Baner, Pune, Maharashtra, India. It designs homes, interiors and commercial spaces that balance purpose and personality, with 5+ years of experience across residential, commercial, interior and landscape work.
+
+Website: https://the-casa-elan-website.vercel.app/
+Contact: panditdimple21@gmail.com · +91 91685 21942 · Baner, Pune, Maharashtra, India
+Enquiries: use the enquiry form on the website (https://the-casa-elan-website.vercel.app/#contact)
+
+## About Dimple Pandit
+
+- Architect and designer behind The Casa Elan, with 5+ years of experience.
+- Bachelor of Architecture, D.Y. Patil School of Architecture, Ambi, Pune (2019–2023).
+- Practice: Interior Designer at Livspace Home Interiors (Sept 2024 – Nov 2025); Junior Architect at Himanshu Palan Architects, Pune.
+- Certification: Design Interventions — BIM modelling tools (Autodesk Revit, Dynamo), August 2022.
+- Approach: inspired by modernist architecture, classical interior design and contemporary art; a particular interest in residential projects and visualising spaces in 3D.
+- Software: AutoCAD, Revit, SketchUp, Lumion, Enscape, Photoshop, MS Office.
+- Skills: Sketching, Conceptualisation, Hand rendering, Presentation, Form generation, Typography, 3D modelling, Hand drafting, Model making, Wall painting, Canvas painting, Problem solving.
+- Languages: English, Marathi, Hindi.
+
+## Services
+
+- Residential architecture and bungalow planning
+- Interior design for apartments, bedrooms, living rooms and entrance foyers, including bespoke furniture
+- Commercial and office interiors, including technical drawings (electrical layouts, false ceilings)
+- Landscape and courtyard design
+- Concept development, 3D visualisation, working drawings and site coordination
+
+## Residential projects
+
+- **01 · Residential Design** (Internship project; 4BHK · 2,481 sq ft): The concept for this 4BHK modern residential apartment is to give residents a harmonious blend of luxury, comfort and style. Combining a neutral colour palette, wooden flooring and marble texture accents, it aims for a timeless, elegant living space that caters to the needs and desires of modern homeowners.
+- **03 · The Italian Courtyard** (Graduation project; 300 sq ft · outdoor landscaping): The idea was a fusion between an Italian courtyard — warmth and the classical ideals of order and beauty — and a touch of bohemian lighting. It is more than a landscape and a view of the garden.
+- **04 · Apartment Design** (Internship project; Kid's room 131 sq ft · master 151 sq ft): Designing a kid's room is always challenging and exhilarating. The client wanted their eight-year-old's room to have a bold, bright ambience with a casual, juvenile theme.
+- **05 · Bhayani Bungalow** (Internship project; 6BHK · G+2): A 6BHK bungalow for a client with a very clear idea of what he wanted, designed as closely to that brief as possible.
+- **06 · Sachani Bungalow** (Internship project; 7BHK bungalow · Nagpur): Planning and interior design for a proposed 7BHK bungalow at Nagpur: floor plans for every level, sections and a ground floor layout, carried through to execution on site.
+- **08 · Vashi Apartment** (Internship project; 3BHK · 1,256 sq ft): An interior project for a 3BHK apartment at Vashi, Maharashtra. The client wanted a rich, minimal ambience in the bedrooms and living area, and a personal touch in furniture and colour.
+- **11 · Master Bedroom** (Freelance project; 300 sq ft · Amravati): The 300 sq ft bedroom nests in an old residence in Amravati. The brief asked for interiors that delight the eye with modern comfort, luxury, elegance and function, delivered in a palette of marble, laminates and light — subtle greys with a deliberate red.
+
+## Commercial projects
+
+- **02 · Cosmopolitan Club** (Internship project; 2,577 sq m built-up · 3,681 sq m total): The concept for the Cosmopolitan Club is a space that melds into the surrounding landscape through curves and soft edges. Curved lines draw you in, welcome you and bring the warmth of nature inside.
+- **07 · Amit Shah's Project** (Internship work; Furniture layout · elevations): Internship work on a proposed furniture layout for Mr. Amit Shah: west, south and north elevations of a multi-storey building, with door and window schedules.
+- **09 · Info Origin Office** (Internship work; IT office for 600 people · Gondia): Info Origin is an IT office building at Gondia, Maharashtra, designed for 600 people. The idea is a building that is convenient for its users, with an ambience that is minimal yet aesthetic.
+- **10 · Office Technical Drawings** (Technical drawing; Total carpet area 2,258 sq ft): Technical drawings for an office: an electric fittings drawing with a full legend and notes, and false ceiling drawings with sections for the conference room and the counselling room.
+
+## Studio work
+
+Beyond architecture: models, sketch & paint, urban sketching, photography — including scale models, charcoal portraits, acrylic paintings, urban ink and watercolour sketches, and photography of heritage architecture.
+
+## Website sections
+
+- [About](https://the-casa-elan-website.vercel.app/#about): introduction to Dimple Pandit and The Casa Elan
+- [Projects](https://the-casa-elan-website.vercel.app/#projects): all eleven projects, with renders, plans, sections and elevations
+- [Experience](https://the-casa-elan-website.vercel.app/#experience): education, practice and certification
+- [Skills](https://the-casa-elan-website.vercel.app/#skills): software, competences and languages
+- [Studio](https://the-casa-elan-website.vercel.app/#studio): models, sketches, paintings and photography
+- [Contact](https://the-casa-elan-website.vercel.app/#contact): enquiry form, email and phone
