@@ -2,9 +2,9 @@
 
 > The Casa Elan is the architecture and interior design practice of Dimple Pandit, an architect based in Baner, Pune, Maharashtra, India. It designs homes, interiors and commercial spaces that balance purpose and personality, with 5+ years of experience across residential, commercial, interior and landscape work.
 
-Website: https://the-casa-elan-website.vercel.app/
+Website: https://thecasaelan.com/
 Contact: panditdimple21@gmail.com · +91 91685 21942 · Baner, Pune, Maharashtra, India
-Enquiries: use the enquiry form on the website (https://the-casa-elan-website.vercel.app/#contact)
+Enquiries: use the enquiry form on the website (https://thecasaelan.com/#contact)
 
 ## About Dimple Pandit
 
@@ -48,9 +48,9 @@ Beyond architecture: models, sketch & paint, urban sketching, photography — in
 
 ## Website sections
 
-- [About](https://the-casa-elan-website.vercel.app/#about): introduction to Dimple Pandit and The Casa Elan
-- [Projects](https://the-casa-elan-website.vercel.app/#projects): all eleven projects, with renders, plans, sections and elevations
-- [Experience](https://the-casa-elan-website.vercel.app/#experience): education, practice and certification
-- [Skills](https://the-casa-elan-website.vercel.app/#skills): software, competences and languages
-- [Studio](https://the-casa-elan-website.vercel.app/#studio): models, sketches, paintings and photography
-- [Contact](https://the-casa-elan-website.vercel.app/#contact): enquiry form, email and phone
+- [About](https://thecasaelan.com/#about): introduction to Dimple Pandit and The Casa Elan
+- [Projects](https://thecasaelan.com/#projects): all eleven projects, with renders, plans, sections and elevations
+- [Experience](https://thecasaelan.com/#experience): education, practice and certification
+- [Skills](https://thecasaelan.com/#skills): software, competences and languages
+- [Studio](https://thecasaelan.com/#studio): models, sketches, paintings and photography
+- [Contact](https://thecasaelan.com/#contact): enquiry form, email and phone
